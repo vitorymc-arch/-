@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الشفاء | الرقية الشرعية والطب البديل</title>
+<style>
+body{font-family:Arial;direction:rtl;text-align:center;background:#f7f7f7;margin:0}
+header{background:#0a7c5c;color:#fff;padding:40px 20px}
+section{padding:20px}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:15px 25px;
+text-decoration:none;border-radius:8px;font-size:18px;margin-top:20px}
+.footer{background:#222;color:#fff;padding:10px;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>مركز الشفاء</h1>
+<p>متخصصون في الرقية الشرعية والعلاج بالطب البديل وفق القرآن والسنة</p>
+<a class="btn" href="https://wa.me/905072434990">تواصل معنا عبر واتساب</a>
+</header>
+
+<section>
+<h2>خدماتنا</h2>
+<p>• الرقية الشرعية</p>
+<p>• علاج العين والحسد</p>
+<p>• علاج السحر والمس</p>
+<p>• العلاج بالطب البديل</p>
+</section>
+
+<section>
+<h2>رسالتنا</h2>
+<p>
+نسعى لمساعدة الناس على الشفاء بإذن الله،  
+من خلال الرقية الشرعية والطب البديل بأسلوب شرعي وآمن.
+</p>
+</section>
+
+<div class="footer">
+جميع الحقوق محفوظة © مركز الشفاء
+</div>
+
+</body>
+</html>
